@@ -20,6 +20,18 @@ This Code of Conduct applies to all project spaces and public communication rela
 ## Enforcement Responsibilities
 Project maintainers are responsible for clarifying and enforcing these standards.
 
+## Enforcement
+
+Instances of abusive, harassing, or otherwise unacceptable
+behavior may be reported to the community leaders responsible
+for enforcement.
+
+All complaints will be reviewed and investigated promptly
+and fairly. Community leaders are responsible for taking
+appropriate and fair corrective action in response to any
+behavior that they consider inappropriate, threatening,
+offensive, or harmful.
+
 ## Enforcement Guidelines
 1. Warning for minor violations.
 2. Temporary action for repeated violations.
